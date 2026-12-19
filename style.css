@@ -1,4 +1,10 @@
 *{box-sizing:border-box}
+.contents{background:#211f2b;padding:1rem;border:1px solid #504962;border-radius:16px;margin:1.3rem 0}
+.contents summary{font-weight:650;cursor:pointer}
+.contents a{display:block;padding:.6rem 0;color:#ffced7}
+section{scroll-margin-top:2rem}
+section:target{border-left:3px solid #ff91a3;padding-left:1rem}
+@media print{.contents,.langs,aside,.topics,.back{display:none}body,html,article,section,h1,h2,p,a{background:white!important;color:black!important}}
 html{color-scheme:dark;background:#100f17;color:#f9f6fa;font:17px/1.6 system-ui,-apple-system,sans-serif}
 body{margin:0;background:radial-gradient(ellipse at 84% 8%,#31203488,transparent 38rem);overflow-wrap:anywhere}
 header,footer,main{width:min(1080px,91%);margin:auto}
